@@ -1,4 +1,6 @@
-# OCN: Популярные категории для OpenCart 4.1
+# <img src="images/icon.png" width="40" height="40" align="absmiddle" alt=""> OCN: Популярные категории для OpenCart 4.1
+
+![OCN — Популярные категории для OpenCart 4.1](images/banner.png)
 
 > **Вы используете это ПО на свой страх и риск. Автор не несёт никакой ответственности**
 >
