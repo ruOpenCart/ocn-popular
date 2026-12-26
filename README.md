@@ -10,7 +10,7 @@
 >
 > Changes can hide categories or replace storefront links. Test the action on a test store first. Proceed on a live store only if you understand the consequences. Make an independent backup of the files and database before any destructive action.
 
-[Версия 1.0.0](CHANGELOG.md) · OpenCart 4.1.0.4 · PHP от 8.1 · `ocn_popular.ocmod.zip`
+[Версия 1.0.1](CHANGELOG.md) · OpenCart 4.1.0.4 · PHP от 8.1 · `ocn_popular.ocmod.zip`
 
 Блоки популярных категорий: картинка, отмеченные подкатегории и ссылка «Все товары». Четыре варианта оформления, блоки настраиваются вручную в админке. Витрина без jQuery и сторонних библиотек: JavaScript не нужен, раскрытие подкатегорий построено на `<details>`.
 
